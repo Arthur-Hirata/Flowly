@@ -6,10 +6,10 @@ Landing page de uma plataforma fictícia de produtividade, desenvolvida para pra
 
 ## 🛠️ Tecnologias
 
-* React
-* TypeScript
-* Tailwind CSS
-* Vite
+* React.
+* TypeScript.
+* Tailwind CSS.
+* Vite.
 
 ## 🎨 Sobre o projeto
 
@@ -18,11 +18,11 @@ O Flowly é uma landing page responsiva para uma ferramenta fictícia de gerenci
 O projeto foi desenvolvido como forma de praticar:
 
 * Componentização com React
-* Tipagem com TypeScript
-* Estilização com Tailwind CSS
-* Design responsivo
-* Light/Dark Theme
-* Componentes e interações reutilizáveis
+* Tipagem com TypeScript.
+* Estilização com Tailwind CSS.
+* Design responsivo.
+* Light/Dark Theme.
+* Componentes e interações reutilizáveis.
 
 ## 🚀 Como executar
 
